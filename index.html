@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#F7F4EE">
 <meta name="description" content="TMKhan Builders & Developers: residential communities, luxury farmhouses and infrastructure in Islamabad. Official development partner of Army Welfare Trust.">
 <title>TMKhan Builders &amp; Developers</title>
-<link rel="icon" type="image/svg+xml" href="assets/img/tmkhan-favicon.svg">
+<link rel="icon" type="image/jpeg" href="assets/img/logo.jpeg">
 <link rel="preload" href="assets/fonts/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
@@ -48,6 +48,15 @@ body { font-family: "Manrope", system-ui, sans-serif; }
 /* Cormorant defaults to old-style figures; lining figures keep "E-18", "15+" and phone numbers even. */
 .font-serif { font-variant-numeric: lining-nums; }
 
+/* Site logo. logo.jpeg is a 1024px square with wide margins, so the box crops to the artwork
+   (x 234–790, y 216–806); set its height and the width follows. "darken" drops the file's
+   ivory ground into the paper and haze backgrounds behind it. */
+.tmk-logo { position: relative; display: block; overflow: hidden; aspect-ratio: 556 / 590; }
+.tmk-logo img {
+  position: absolute; max-width: none; width: 180%; height: auto;
+  left: -42.09%; top: -36.61%; mix-blend-mode: darken;
+}
+
 /* Hero: a pale wash over the film, strongest behind the text (left) and under the header (top). */
 .tmk-wash {
   background:
@@ -83,18 +92,6 @@ textarea.tmk-field { resize: vertical; min-height: 112px; }
 
 <a href="#tmk-main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[10000] focus:bg-navy focus:text-paper focus:px-4 focus:py-3 focus:text-[14px] focus:font-semibold">Skip to content</a>
 
-<!-- Dev Nav -->
-<div style="position:sticky;top:0;z-index:9999;background:#0B1624;border-bottom:1px solid rgba(176,138,78,0.4);font-family:'Manrope',sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em">
-  <div style="max-width:1200px;margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 0">
-    <span style="color:#9AA6B5;padding:10px 16px 10px 0;border-right:1px solid rgba(176,138,78,0.3);margin-right:8px">PAGES</span>
-    <a href="index.html"            style="color:#C9A66B;text-decoration:none;padding:10px 14px;display:inline-block" onmouseover="this.style.color='#F7F4EE'" onmouseout="this.style.color='#C9A66B'">Landing page 1</a>
-    <a href="index1.html" style="color:#C9A66B;text-decoration:none;padding:10px 14px;display:inline-block" onmouseover="this.style.color='#F7F4EE'" onmouseout="this.style.color='#C9A66B'">Landing page 2</a>
-    <a href="index2.html"           style="color:#C9A66B;text-decoration:none;padding:10px 14px;display:inline-block" onmouseover="this.style.color='#F7F4EE'" onmouseout="this.style.color='#C9A66B'">Landing page 3</a>
-    <span style="flex:1"></span>
-    <a href="img-assets.html" style="color:#B08A4E;text-decoration:none;padding:10px 14px;display:inline-block;border-left:1px solid rgba(176,138,78,0.3)" onmouseover="this.style.color='#F7F4EE'" onmouseout="this.style.color='#B08A4E'">Logos</a>
-  </div>
-</div>
-
 <!-- Hero: film under a pale wash, header sits inside it -->
 <section id="top" class="relative isolate overflow-hidden bg-paper">
   <!-- Anchored bottom-left and enlarged 10% so the film's top-right watermark stays cropped off at any viewport shape -->
@@ -106,7 +103,7 @@ textarea.tmk-field { resize: vertical; min-height: 112px; }
   <header class="relative">
     <div class="max-w-[1200px] mx-auto px-6 pt-6 md:pt-8 flex flex-wrap items-center justify-between gap-x-10 gap-y-4">
       <a href="#top" class="block rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brass">
-        <img src="assets/img/logo-transparent.png" alt="TMKhan Builders &amp; Developers" width="556" height="591" class="h-[76px] md:h-[96px] w-auto">
+        <span class="tmk-logo h-[76px] md:h-[96px]"><img src="assets/img/logo.jpeg" alt="TMKhan Builders &amp; Developers" width="1024" height="1024"></span>
       </a>
       <nav aria-label="Main" class="flex flex-wrap items-center gap-x-8 gap-y-3">
         <ul class="flex flex-wrap gap-x-7 gap-y-1 list-none m-0 p-0 text-[15px] font-medium">
@@ -386,9 +383,9 @@ textarea.tmk-field { resize: vertical; min-height: 112px; }
     <div class="grid gap-12 md:grid-cols-[minmax(0,1.4fr)_repeat(3,minmax(0,1fr))]">
       <div>
         <a href="#top" class="inline-block rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brass">
-          <img src="assets/img/logo3.png" alt="TMKhan Builders &amp; Developers" width="1600" height="430" loading="lazy" class="h-[44px] w-auto">
+          <span class="tmk-logo h-[120px]"><img src="assets/img/logo.jpeg" alt="TMKhan Builders &amp; Developers" width="1024" height="1024" loading="lazy"></span>
         </a>
-        <p class="m-0 mt-6 font-serif font-light text-[26px] leading-[1.25] text-navy">Building landmarks.<br>Creating legacies.</p>
+        <p class="m-0 mt-6 font-serif font-light text-[20px] leading-[1.25] text-navy">Building landmarks.<br>Creating legacies.</p>
       </div>
       <nav aria-label="Projects">
         <h2 class="m-0 text-[14px] font-semibold text-brassink">Projects</h2>
