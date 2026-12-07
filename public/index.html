@@ -8,8 +8,9 @@
 <title>TMKhan Builders &amp; Developers</title>
 <link rel="icon" type="image/jpeg" href="assets/img/logo.jpeg">
 <link rel="preload" href="assets/fonts/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
+<!-- data-cfasync="false": Cloudflare Rocket Loader must not defer Tailwind, or the page flashes unstyled. -->
+<script data-cfasync="false" src="https://cdn.tailwindcss.com"></script>
+<script data-cfasync="false">
 tailwind.config = {
   theme: {
     extend: {
@@ -95,7 +96,7 @@ textarea.tmk-field { resize: vertical; min-height: 112px; }
 <!-- Hero: film under a pale wash, header sits inside it -->
 <section id="top" class="relative isolate overflow-hidden bg-paper">
   <!-- Anchored bottom-left and enlarged 10% so the film's top-right watermark stays cropped off at any viewport shape -->
-  <video id="tmk-hero-video" data-tmk-video class="absolute inset-0 -z-20 w-full h-full object-cover object-left-bottom origin-bottom-left scale-110" muted loop playsinline preload="auto" poster="assets/video/tmkhan-aerial-landscape-poster.jpg" aria-hidden="true">
+  <video id="tmk-hero-video" data-tmk-video class="absolute inset-0 -z-20 w-full h-full object-cover object-left-bottom origin-bottom-left scale-110" muted loop playsinline preload="auto" aria-hidden="true">
     <source src="assets/video/tmkhan-aerial-landscape.mp4" type="video/mp4">
   </video>
   <div class="tmk-wash absolute inset-0 -z-10" aria-hidden="true"></div>
@@ -174,7 +175,7 @@ textarea.tmk-field { resize: vertical; min-height: 112px; }
 
     <div class="grid grid-cols-2 grid-rows-2 gap-3">
       <div class="relative row-span-2 aspect-[9/16] overflow-hidden bg-navy">
-        <video id="tmk-about-video" data-tmk-video class="absolute inset-0 w-full h-full object-cover" muted loop playsinline preload="metadata" poster="assets/video/tmkhan-portrait-poster.jpg" aria-hidden="true">
+        <video id="tmk-about-video" data-tmk-video class="absolute inset-0 w-full h-full object-cover" muted loop playsinline preload="metadata" aria-hidden="true">
           <source src="assets/video/tmkhan-portrait.mp4" type="video/mp4">
         </video>
         <button type="button" data-tmk-video-toggle="tmk-about-video" class="absolute bottom-3 left-3 inline-flex items-center gap-2 px-3 py-2 border border-navy/20 bg-paper/85 text-[12px] font-semibold text-navy cursor-pointer hover:bg-paper focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brass">
