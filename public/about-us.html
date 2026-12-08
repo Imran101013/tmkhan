@@ -56,39 +56,41 @@ body { font-family: "Manrope", system-ui, sans-serif; }
 
 <a href="#tmk-main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[10000] focus:bg-navy focus:text-paper focus:px-4 focus:py-3 focus:text-[14px] focus:font-semibold">Skip to content</a>
 
-<header class="bg-paper border-line">
-  <div class="max-w-[1200px] mx-auto px-6 pt-6 md:pt-8 pb-6 flex flex-wrap items-center justify-between gap-x-10 gap-y-4">
-    <a href="index.html" class="block rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brass">
-      <span class="tmk-logo h-[76px] md:h-[96px]"><img src="assets/img/logo.jpeg" alt="TMKhan Builders &amp; Developers" width="1024" height="1024"></span>
-    </a>
-    <nav aria-label="Main" class="flex flex-wrap items-center gap-x-8 gap-y-3">
-      <ul class="flex flex-wrap gap-x-7 gap-y-1 list-none m-0 p-0 text-[15px] font-medium">
-        <li><a href="index.html#projects"  class="text-navy no-underline py-2 inline-block hover:text-brassink focus-visible:outline focus-visible:outline-2 focus-visible:outline-brass">Projects</a></li>
-        <li><a href="index.html#expertise" class="text-navy no-underline py-2 inline-block hover:text-brassink focus-visible:outline focus-visible:outline-2 focus-visible:outline-brass">Expertise</a></li>
-        <li><a href="about-us.html"        class="text-brassink no-underline py-2 inline-block border-b border-brass focus-visible:outline focus-visible:outline-2 focus-visible:outline-brass" aria-current="page">About</a></li>
-        <li><a href="index.html#contact"   class="text-navy no-underline py-2 inline-block hover:text-brassink focus-visible:outline focus-visible:outline-2 focus-visible:outline-brass">Contact</a></li>
-      </ul>
-      <a href="index.html#contact" class="hidden sm:inline-block text-[14px] font-semibold text-navy no-underline px-5 py-3 border border-brass bg-paper/40 hover:bg-navy hover:border-navy hover:text-paper transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brass">Book a consultation</a>
-    </nav>
-  </div>
-</header>
-
 <main id="tmk-main">
 
-<!-- Page heading -->
-<section class="relative isolate overflow-hidden py-28 md:py-36">
-  <img src="assets/img/film/film-margalla.jpg" alt="" aria-hidden="true" width="1920" height="1080" class="absolute inset-0 -z-20 w-full h-full object-cover object-center">
-  <div class="absolute inset-0 -z-10 bg-navy/70"></div>
-  <div class="max-w-[1200px] mx-auto px-6">
+<!-- Hero: header sits inside so it appears transparent over the image -->
+<section class="relative isolate overflow-hidden">
+  <img src="assets/img/tmkhan about hero.jpg" alt="" aria-hidden="true" width="1920" height="1080" class="absolute inset-0 -z-20 w-full h-full object-cover object-center">
+  <div class="absolute inset-0 -z-10 bg-navy/60"></div>
+  <div class="absolute inset-x-0 top-0 -z-10 h-36 bg-gradient-to-b from-paper/90 to-transparent"></div>
+
+  <header class="relative">
+    <div class="max-w-[1200px] mx-auto px-6 pt-6 md:pt-8 flex flex-wrap items-center justify-between gap-x-10 gap-y-4">
+      <a href="index.html" class="block rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brass">
+        <span class="tmk-logo tmk-logo-ondark h-[76px] md:h-[96px]"><img src="assets/img/logo.jpeg" alt="TMKhan Builders &amp; Developers" width="1024" height="1024"></span>
+      </a>
+      <nav aria-label="Main" class="flex flex-wrap items-center gap-x-8 gap-y-3">
+        <ul class="flex flex-wrap gap-x-7 gap-y-1 list-none m-0 p-0 text-[15px] font-medium">
+          <li><a href="index.html#projects"  class="text-navy no-underline py-2 inline-block hover:text-brassink focus-visible:outline focus-visible:outline-2 focus-visible:outline-brass">Projects</a></li>
+          <li><a href="index.html#expertise" class="text-navy no-underline py-2 inline-block hover:text-brassink focus-visible:outline focus-visible:outline-2 focus-visible:outline-brass">Expertise</a></li>
+          <li><a href="about-us.html"        class="text-brassink no-underline py-2 inline-block border-b border-brass focus-visible:outline focus-visible:outline-2 focus-visible:outline-brass" aria-current="page">About</a></li>
+          <li><a href="index.html#contact"   class="text-navy no-underline py-2 inline-block hover:text-brassink focus-visible:outline focus-visible:outline-2 focus-visible:outline-brass">Contact</a></li>
+        </ul>
+        <a href="index.html#contact" class="hidden sm:inline-block text-[14px] font-semibold text-navy no-underline px-5 py-3 border border-brass bg-paper/40 hover:bg-navy hover:border-navy hover:text-paper transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brass">Book a consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="max-w-[1200px] mx-auto px-6 pt-16 pb-28 md:pt-20 md:pb-36">
     <h1 class="m-0 mt-4 font-serif font-light text-paper text-[clamp(42px,5.8vw,80px)] leading-[1.0] tracking-[-.02em] max-w-[20ch]">The people behind TMKhan</h1>
     <p class="m-0 mt-7 max-w-[58ch] text-[18px] leading-[1.75] text-ondark">For more than fifteen years, TMKhan Builders &amp; Developers has been shaped by two founding partners whose combined vision, integrity and drive have defined every project we deliver.</p>
   </div>
 </section>
 
 <!-- Leadership -->
-<section class="bg-haze py-20 md:py-28">
+<section class="bg-haze py-20 md:py-20">
   <div class="max-w-[1200px] mx-auto px-6">
-    <div class="mt-12 grid gap-10 sm:grid-cols-2 max-w-[720px] mx-auto">
+    <div class="grid gap-20 sm:grid-cols-2 max-w-[720px] mx-auto">
 
       <!-- Awais Khan -->
       <article class="bg-paper">
@@ -105,8 +107,8 @@ body { font-family: "Manrope", system-ui, sans-serif; }
         </div>
         <div class="p-2">
           <h3 class="m-0 font-serif font-medium text-[32px] leading-[1.15] text-navy">Awais Khan</h3>
-          <!-- <p class="m-0 mt-1 text-[14px] font-semibold text-brassink">Co-Founder &amp; Managing Director</p> -->
-          <!-- <p class="m-0 mt-5 text-[16px] leading-[1.75] text-slate">Awais Khan brings strategic vision and deep market knowledge to every TMKhan development. His leadership has been instrumental in establishing the company as a trusted name in Islamabad's real estate landscape.</p> -->
+          <p class="m-0 mt-1 text-[14px] font-semibold text-brassink">Co-Founder &amp; Managing Director</p>
+          <p class="m-0 mt-5 text-[16px] leading-[1.75] text-slate">Awais Khan brings strategic vision and deep market knowledge to every TMKhan development. His leadership has been instrumental in establishing the company as a trusted name in Islamabad's real estate landscape.</p>
         </div>
       </article>
 
@@ -132,8 +134,8 @@ body { font-family: "Manrope", system-ui, sans-serif; }
         </div>
         <div class="p-2">
           <h3 class="m-0 font-serif font-medium text-[32px] leading-[1.15] text-navy">Sadam Khan</h3>
-          <!-- <p class="m-0 mt-1 text-[14px] font-semibold text-brassink">Co-Founder &amp; Director of Operations</p> -->
-          <!-- <p class="m-0 mt-5 text-[16px] leading-[1.75] text-slate">Sadam Khan oversees the operational excellence that underpins every TMKhan project. His hands-on approach to construction quality and community development ensures each development exceeds expectations.</p> -->
+          <p class="m-0 mt-1 text-[14px] font-semibold text-brassink">Co-Founder &amp; Director of Operations</p>
+          <p class="m-0 mt-5 text-[16px] leading-[1.75] text-slate">Sadam Khan oversees the operational excellence that underpins every TMKhan project. His hands-on approach to construction quality and community development ensures each development exceeds expectations.</p>
         </div>
       </article>
 
@@ -142,10 +144,10 @@ body { font-family: "Manrope", system-ui, sans-serif; }
 </section>
 
 <!-- Company values band -->
-<section class="py-20 md:py-28 bg-paper">
+<section class="py-20 md:py-20 bg-paper">
   <div class="max-w-[1200px] mx-auto px-6">
     <h2 class="m-0 font-serif font-light text-navy text-[clamp(38px,4.6vw,60px)] leading-[1.04] tracking-[-.015em] max-w-[22ch]">Built on experience. Driven by vision. Defined by trust.</h2>
-    <div class="mt-12 grid gap-8 sm:grid-cols-3 border-t border-line pt-12">
+    <div class="grid gap-8 sm:grid-cols-3 pt-12">
       <div>
         <p class="m-0 text-[14px] font-semibold text-brassink">Experience</p>
         <p class="m-0 mt-3 text-[16px] leading-[1.75] text-slate">More than 15 years and 20+ delivered projects across Islamabad's most prominent developments.</p>
